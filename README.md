@@ -1,4 +1,4 @@
-🎄 Christmas Man Walk – Animated Web Scene
+🎄 Christmas Man Walk – Animated Web Scene !
 🔷 Project Overview
 
 Christmas Man Walk is a creative front-end animation project developed using modern web technologies. The application visually demonstrates a walking character approaching a Christmas tree, triggering a glowing light effect to simulate a festive celebration moment.
